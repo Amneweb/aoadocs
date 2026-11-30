@@ -94,7 +94,18 @@ Una vez seleccionada la fecha, aparecerán los competidores pertenecientes al en
 
 **SELECCIONAR COMPETIDORES Y ELEMENTOS**
 
-Para cada competidor se deberán elegir los elementos a medir. Si es la primera vez que miden, deberá cargarse la información de cada elemento. Si ya midieron, podrá elegirse el elemento existente o, si se quiere medir un elemento que nunca fue medido, se deberán cargar los datos de dicho elemento.
+Para cada competidor se deberán elegir los elementos a medir. Salvo para el casco (cuyos datos ya aparecen cargados automáticamente) para los elementos que se midan por primera vez deberá cargarse la información de cada uno. Si ya habían sido medidos, podrá elegirse el elemento existente.
+
+**Datos pedidos según el tipo de elemento**
+
+| Elemento           | Datos solicitados                                                          | <span className="text-red-500">Datos obligatorios</span> |
+| ------------------ | -------------------------------------------------------------------------- | -------------------------------------------------------- |
+| Partes del aparejo | Nro de serie<br />Marca<br />Modelo                                        | Marca                                                    |
+| Timón y orza       | Nro de serie<br /> Marca<br /> Modelo<br />                                | Marca                                                    |
+| Casco              | Informar si se presentará el libro                                         | Información sobre el libro                               |
+| Vela               | Nro de serie<br />Marca<br />Modelo<br />Indicar si se pide el certificado | Marca<br />Certificación (sí o no)                       |
+
+**En todos los elementos aparece el campo Fabricante, no hace falta completarlo salvo casos especiales. Por ahora dejarlo vacío.**
 
 ![Captura de pantalla de la vista desktop donde se ven ejemplos de carga de elementos y sus datos](/medicion3.jpg)
 
